@@ -1,0 +1,100 @@
+body {
+  margin: 0;
+  background-color: #0f0f0f;
+  color: #ffffff;
+  font-family: 'Segoe UI', sans-serif;
+}
+
+.navbar {
+  display: flex;
+  justify-content: center;
+  gap: 30px;
+  padding: 20px 0;
+  background-color: #0f0f0f;
+}
+
+.navbar a {
+  color: white;
+  text-decoration: none;
+  font-weight: bold;
+  position: relative;
+  transition: color 0.3s ease;
+}
+
+.navbar a.active,
+.navbar a:hover {
+  color: #e26c6c;
+}
+
+.navbar a.active::after,
+.navbar a:hover::after {
+  content: '';
+  position: absolute;
+  width: 100%;
+  height: 2px;
+  background: #e26c6c;
+  left: 0;
+  bottom: -5px;
+}
+
+.container {
+  max-width: 1000px;
+  margin: auto;
+  padding: 40px 20px;
+}
+
+h1.glow-title {
+  font-size: 3rem;
+  text-align: center;
+  margin-bottom: 50px;
+  color: white;
+}
+
+h1.glow-title span {
+  color: #e26c6c;
+  text-shadow: 0 0 10px #e26c6c, 0 0 #e26c6c;
+}
+
+.hobby-grid {
+  display: grid;
+  grid-template-columns: repeat(auto-fit, minmax(260px, 1fr));
+  gap: 30px;
+}
+
+.hobby-card {
+  background-color: #1a1a1a;
+  padding: 25px;
+  border-radius: 15px;
+  box-shadow: 0 0 10px #111;
+  transition: transform 0.3s ease;
+  text-align: center;
+}
+
+.hobby-card:hover {
+  transform: translateY(-8px);
+  box-shadow: 0 0 15px #e26c6c55;
+}
+
+.hobby-card i {
+  font-size: 2.5rem;
+  color: #e26c6c;
+  margin-bottom: 15px;
+}
+
+.hobby-card h3 {
+  color: #f1f1f1;
+  margin-bottom: 10px;
+}
+
+.hobby-card p {
+  font-size: 0.95rem;
+  line-height: 1.5;
+  color: #ccc;
+}
+
+footer {
+  text-align: center;
+  padding: 30px;
+  font-size: 0.9rem;
+  color: #999;
+}
